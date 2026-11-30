@@ -1,11 +1,11 @@
 # Hi, I'm Maher 👋
 
 **Full-Stack Developer** specializing in **Laravel, PHP, Angular, and Node.js**.
-Currently expanding into **AWS Cloud Engineering** ☁️
+Also skilled in **AWS Cloud Engineering** ☁️
 
 - 💼 **Freelancer** — available for new projects
 - 🎯 **Open to full-time opportunities**
-- 🌱 Currently studying **AWS Cloud Engineering**
+- ☁️ **AWS Cloud Engineer**
 - 🌍 Languages: **English · German**
 - 📫 Reach me: m.shalash@outlook.de
 
@@ -49,7 +49,7 @@ Currently expanding into **AWS Cloud Engineering** ☁️
 - Build scalable **web applications** with Laravel & Node.js
 - Develop modern **SPAs** with Angular
 - Craft clean, responsive **UIs** with Tailwind & Bootstrap
-- Deploy & manage infrastructure on **AWS** (in progress 🎓)
+- Deploy & manage infrastructure on **AWS**
 
 ---
 
