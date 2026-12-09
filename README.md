@@ -45,6 +45,22 @@ Also skilled in **AWS Cloud Engineering** and **CI/CD** ☁️
 
 ---
 
+## 🏅 Certifications
+
+[![AWS Certified Cloud Practitioner](https://img.shields.io/badge/AWS-Certified_Cloud_Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](https://www.credly.com/badges/19a07f7a-0ff1-4ff9-9984-e7a051de775a)
+
+**AWS Certified Cloud Practitioner (CLF-C02)**  
+Amazon Web Services (AWS) · December 2026
+
+<br>
+
+[![Linux Professional Institute LPIC-1](https://img.shields.io/badge/Linux_Professional_Institute-LPIC--1-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://cs.lpi.org/caf/Xamman/certification/verify/LPI000659027/8ahh2pzxnq)
+
+**Linux Professional Institute Certification (LPIC-1)**  
+Linux Professional Institute (LPI) · 2025
+
+---
+
 ## 🚀 What I Do
 
 - Build scalable **web applications** with Laravel & Node.js
